@@ -1,20 +1,20 @@
 {
-  "name": "mkdocstrings_python_legacy",
-  "package": "mkdocstrings-python-legacy",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocstrings_python_legacy — مكتبة mkdocstrings_handlers للغة APL للغة APL",
-  "description": "مكتبة mkdocstrings_handlers للغة APL. كلمات عربية للغة APL تلف حزمة mkdocstrings_handlers.",
-  "entry": "mkdocstrings_python_legacy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocstrings-python-legacy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocstrings_python_legacy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocstrings_python_legacy"
+ "name": "mkdocstrings_python_legacy",
+ "package": "mkdocstrings-python-legacy",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocstrings_python_legacy للغة APL",
+ "description": "مكتبة mkdocstrings_handlers للغة APL. كلمات عربية للغة APL تلف حزمة mkdocstrings_handlers.",
+ "entry": "mkdocstrings_python_legacy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocstrings-python-legacy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocstrings_python_legacy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocstrings_python_legacy"
 }
